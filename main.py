@@ -5,8 +5,10 @@ if __name__ =="__main__":
     area.leerNumeros()
     rectangulo = area.AreaRectangulo()
     triangulo = area.AreaTriangulo()
+    circulo = area.AreaCirculo()
 
     print("El area de el Rectangulo es: ", rectangulo)
     print("El area del Triangulo es: ", triangulo)
+    print("El area del circulo es: ", circulo)
 
 
